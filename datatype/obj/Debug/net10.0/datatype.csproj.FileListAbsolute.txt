@@ -1,0 +1,14 @@
+C:\Users\Vikash\Desktop\c sharp\datatype\bin\Debug\net10.0\datatype.exe
+C:\Users\Vikash\Desktop\c sharp\datatype\bin\Debug\net10.0\datatype.deps.json
+C:\Users\Vikash\Desktop\c sharp\datatype\bin\Debug\net10.0\datatype.runtimeconfig.json
+C:\Users\Vikash\Desktop\c sharp\datatype\bin\Debug\net10.0\datatype.dll
+C:\Users\Vikash\Desktop\c sharp\datatype\bin\Debug\net10.0\datatype.pdb
+C:\Users\Vikash\Desktop\c sharp\datatype\obj\Debug\net10.0\datatype.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vikash\Desktop\c sharp\datatype\obj\Debug\net10.0\datatype.AssemblyInfoInputs.cache
+C:\Users\Vikash\Desktop\c sharp\datatype\obj\Debug\net10.0\datatype.AssemblyInfo.cs
+C:\Users\Vikash\Desktop\c sharp\datatype\obj\Debug\net10.0\datatype.csproj.CoreCompileInputs.cache
+C:\Users\Vikash\Desktop\c sharp\datatype\obj\Debug\net10.0\datatype.dll
+C:\Users\Vikash\Desktop\c sharp\datatype\obj\Debug\net10.0\refint\datatype.dll
+C:\Users\Vikash\Desktop\c sharp\datatype\obj\Debug\net10.0\datatype.pdb
+C:\Users\Vikash\Desktop\c sharp\datatype\obj\Debug\net10.0\datatype.genruntimeconfig.cache
+C:\Users\Vikash\Desktop\c sharp\datatype\obj\Debug\net10.0\ref\datatype.dll

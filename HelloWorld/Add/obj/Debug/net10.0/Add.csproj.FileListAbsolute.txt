@@ -1,0 +1,14 @@
+C:\Users\Vikash\Desktop\c sharp\HelloWorld\Add\bin\Debug\net10.0\Add.exe
+C:\Users\Vikash\Desktop\c sharp\HelloWorld\Add\bin\Debug\net10.0\Add.deps.json
+C:\Users\Vikash\Desktop\c sharp\HelloWorld\Add\bin\Debug\net10.0\Add.runtimeconfig.json
+C:\Users\Vikash\Desktop\c sharp\HelloWorld\Add\bin\Debug\net10.0\Add.dll
+C:\Users\Vikash\Desktop\c sharp\HelloWorld\Add\bin\Debug\net10.0\Add.pdb
+C:\Users\Vikash\Desktop\c sharp\HelloWorld\Add\obj\Debug\net10.0\Add.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vikash\Desktop\c sharp\HelloWorld\Add\obj\Debug\net10.0\Add.AssemblyInfoInputs.cache
+C:\Users\Vikash\Desktop\c sharp\HelloWorld\Add\obj\Debug\net10.0\Add.AssemblyInfo.cs
+C:\Users\Vikash\Desktop\c sharp\HelloWorld\Add\obj\Debug\net10.0\Add.csproj.CoreCompileInputs.cache
+C:\Users\Vikash\Desktop\c sharp\HelloWorld\Add\obj\Debug\net10.0\Add.dll
+C:\Users\Vikash\Desktop\c sharp\HelloWorld\Add\obj\Debug\net10.0\refint\Add.dll
+C:\Users\Vikash\Desktop\c sharp\HelloWorld\Add\obj\Debug\net10.0\Add.pdb
+C:\Users\Vikash\Desktop\c sharp\HelloWorld\Add\obj\Debug\net10.0\Add.genruntimeconfig.cache
+C:\Users\Vikash\Desktop\c sharp\HelloWorld\Add\obj\Debug\net10.0\ref\Add.dll
